@@ -1,0 +1,15 @@
+node_modules/
+.env
+dist/
+build/
+Dockerfile.old
+*.log
+.vscode/
+.DS_Store
+
+TP2/.env
+
+**/node_modules
+
+data/
+redis_data/
